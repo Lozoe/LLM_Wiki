@@ -1,0 +1,211 @@
+{
+  "main": {
+    "id": "e0446a31d1dd5b04",
+    "type": "split",
+    "children": [
+      {
+        "id": "2d5dd08edda576d9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b0df7a62a8ffca39",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "关系图谱"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "08a4bbaf2408ddef",
+    "type": "split",
+    "children": [
+      {
+        "id": "84246f5b909a890c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "89ebcb606230f8a7",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "e2a85774ec5c7dc2",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "00b5aad04c79ab12",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "918e7e871099784a",
+    "type": "split",
+    "children": [
+      {
+        "id": "b2d4cde9d342b9eb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "96ba9161500358f2",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "650134ee49d37704",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "7d405f98f91438a1",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "60f3a75cb30c6961",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "e8a03ab0ee46c881",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "b0df7a62a8ffca39",
+  "lastOpenFiles": [
+    "4、企业内部项目文档/Wiki/entity/招商银行.md",
+    "README.md",
+    "generate_concept_entity.py",
+    "extract_frequency.py",
+    "2、小红书AI帖子/Wiki/concept/skill.md",
+    "1、小红书AI帖子原始文件/Wiki/source/🦞龙虾炒股 v3 系统更新完成.md",
+    "1、小红书AI帖子原始文件/Wiki/source/🤖养小龙虾AI全攻略｜你的24小时数字员工！.md",
+    "1、小红书AI帖子原始文件/Wiki/source/面试官问我，如何区别 workflow 和 agent.md",
+    "1、小红书AI帖子原始文件/Wiki/source/非程序员_一步步安装 hermes agent 教程.md",
+    "1、小红书AI帖子原始文件/Wiki/source/零基础小白必看OpenClaw 龙虾安装教程 🦞.md",
+    "1、小红书AI帖子原始文件/Wiki/source/逼自己学完这43页MCP你的Agent就很牛了！.md",
+    "1、小红书AI帖子原始文件/Wiki/source/豆包万能提问公式！直接抄.md",
+    "1、小红书AI帖子原始文件/Wiki/source/让AI研究员陷入 凌晨三点的虚无.md",
+    "1、小红书AI帖子原始文件/Wiki/source/腾讯 ai 应用开发 一面.md",
+    "1、小红书AI帖子原始文件/Wiki/source/给外行媳妇科普啥是OpenClaw她终于搞明白了.md",
+    "1、小红书AI帖子原始文件/Wiki/source/终于搞懂什么是MCP了.md",
+    "1、小红书AI帖子原始文件/Wiki/source/第一批用小龙虾的受害者出现了 这个社死哦.md",
+    "1、小红书AI帖子原始文件/Wiki/source/笑疯了，人类给claudecode做了条鞭子...md",
+    "1、小红书AI帖子原始文件/Wiki/source/现在还有人在聊OpenClaw吗？.md",
+    "1、小红书AI帖子原始文件/Wiki/source/求远程安装OpenClaw的技术人员，付费咨询.md",
+    "1、小红书AI帖子原始文件/Wiki/source/每日分享 _ 什么是Agent？.md",
+    "1、小红书AI帖子原始文件/Wiki/source/每天锐评一个AI产品：OpenClaw.md",
+    "1、小红书AI帖子原始文件/Wiki/source/每天拆解一个AI知识点：MCP.md",
+    "1、小红书AI帖子原始文件/Wiki/source/每天吃透一个大模型知识No_4-MCP.md",
+    "1、小红书AI帖子原始文件/Wiki/source/每天吃透一个AI知识点：MCP模型上下文协议.md",
+    "1、小红书AI帖子原始文件/Wiki/source/最近这哥们消失了🦞.md",
+    "1、小红书AI帖子原始文件/Wiki/source/最近爆火的Hermes agent又是个啥？.md",
+    "1、小红书AI帖子原始文件/Wiki/source/普通人学AI的day4｜别想了，要边学边做边.md",
+    "未命名.base"
+  ]
+}
